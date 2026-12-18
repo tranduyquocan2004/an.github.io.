@@ -9,10 +9,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2f3f1;--surface:#fff;--ink:#15181c;--mute:#566069;--line:#d6dad6;--blue:#3b3f96;--red:#ee3138;--y:#f5c400;--dark:#101216;--led:#fff3d0;--btn:#15181c;--btnt:#fff;
+:root{--bg:#e3e5e2;--surface:#fff;--ink:#15181c;--mute:#566069;--line:#d6dad6;--blue:#3b3f96;--red:#ee3138;--y:#f5c400;--dark:#101216;--led:#fff3d0;--btn:#15181c;--btnt:#fff;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#13161a;--surface:#1b1f24;--ink:#eef0ee;--mute:#9ba4ac;--line:#2d333b;--blue:#9298f5;--btn:#fff3d0;--btnt:#15181c}}
-:root[data-theme="dark"]{--bg:#13161a;--surface:#1b1f24;--ink:#eef0ee;--mute:#9ba4ac;--line:#2d333b;--blue:#9298f5;--btn:#fff3d0;--btnt:#15181c}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#090b0e;--surface:#12151a;--ink:#eef0ee;--mute:#9ba4ac;--line:#262b32;--blue:#9298f5;--btn:#fff3d0;--btnt:#15181c}}
+:root[data-theme="dark"]{--bg:#090b0e;--surface:#12151a;--ink:#eef0ee;--mute:#9ba4ac;--line:#262b32;--blue:#9298f5;--btn:#fff3d0;--btnt:#15181c}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 "Montserrat","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
@@ -119,9 +119,9 @@ section{padding:56px 0}
 }
 @media (prefers-reduced-motion:reduce){.face,.sign{transition:none}html{scroll-behavior:auto}}
 :root{--photo:url("https://st-gorod.com/img/prod-print.webp")}
-body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--photo) center/cover no-repeat;opacity:.075;filter:grayscale(1);pointer-events:none}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body::before{opacity:.22}}
-:root[data-theme="dark"] body::before{opacity:.22}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--photo) center/cover no-repeat;opacity:.17;filter:grayscale(1) contrast(1.1);pointer-events:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) body::before{opacity:.32}}
+:root[data-theme="dark"] body::before{opacity:.32}
 .alt-bg{background:color-mix(in srgb,var(--surface) 84%,transparent)}
 .contact{background:linear-gradient(rgba(16,18,22,.72),rgba(16,18,22,.88)),var(--photo) center 70%/cover no-repeat}
 .lamp{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
@@ -231,7 +231,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--photo
     <div class="grid3">
       <article class="card">
         <div class="cb">
-        <div class="service-photo"><img src="https://images.pexels.com/photos/20042067/pexels-photo-20042067.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Máy in khổ lớn đang vận hành trong xưởng in" loading="lazy" decoding="async"></div>
+        <div class="service-photo"><img src="https://st-gorod.com/img/prod-print.webp" alt="Máy in khổ lớn đang in băng rôn quảng cáo" loading="lazy"></div>
         <h3>In bạt</h3>
         <p>In bạt khổ lớn cho quảng cáo ngoài trời và trong nhà, màu sắc rõ nét, bền dưới nắng mưa.</p>
         <ul><li>Băng rôn, pano, backdrop</li><li>Bạt bảng hiệu cửa hàng</li><li>Bạt sự kiện, khai trương</li></ul>
@@ -240,7 +240,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--photo
       </article>
       <article class="card">
         <div class="cb">
-        <div class="service-photo"><img src="https://images.pexels.com/photos/9101747/pexels-photo-9101747.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Tấm formex in ấn đang được hoàn thiện" loading="lazy" decoding="async"></div>
+        <div class="service-photo"><img src="https://images.squarespace-cdn.com/content/v1/6409277330954d745ca246ed/36175f03-ee21-4232-83ee-e1803b3764e8/unnamed%2B%2815%29.jpg" alt="Thợ kiểm tra thành phẩm in khổ lớn" loading="lazy"></div>
         <h3>In formex cán bóng / mờ</h3>
         <p>In lên tấm formex rồi cán màng. Cán bóng cho màu tươi, cán mờ để hạn chế chói và phản quang.</p>
         <ul><li>Bảng hiệu, bảng giá, bảng chỉ dẫn</li><li>Tấm trưng bày, standee</li><li>Cắt theo kích thước yêu cầu</li></ul>
@@ -249,7 +249,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--photo
       </article>
       <article class="card">
         <div class="cb">
-        <div class="service-photo"><img src="https://images.pexels.com/photos/2482119/pexels-photo-2482119.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Bảng hiệu LED phát sáng tại cửa hàng" loading="lazy" decoding="async"></div>
+        <div class="service-photo"><img src="https://neonfl.com/images/shop/storefront_sign.webp" alt="Bảng hiệu hộp đèn LED phát sáng ngoài cửa hàng" loading="lazy"></div>
         <h3>Hộp đèn LED</h3>
         <p>Thiết kế, gia công và lắp đặt hộp đèn LED để bảng hiệu nổi bật cả ban ngày lẫn ban đêm.</p>
         <ul><li>Hộp đèn mặt bạt hoặc mặt formex</li><li>Khung, đèn LED, nguồn đi kèm</li><li>Lắp đặt tận nơi</li></ul>
@@ -262,8 +262,8 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--photo
     <div class="grid2">
       <article class="card">
         <div class="cb">
-        <div class="service-photo"><img src="https://images.pexels.com/photos/33759184/pexels-photo-33759184.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Góc làm việc cozy với ánh sáng ấm" loading="lazy" decoding="async"></div>
-        <h3>DECOR SETUP WORKING</h3>
+        <div class="service-photo"><img src="https://www.desksetupcreator.com/ideas/cozy-desk-setup-ideas/18.webp" alt="Góc làm việc cozy với ánh sáng ấm" loading="lazy"></div>
+        <h3>Decor setup working</h3>
         <p>Thiết kế góc làm việc theo hai hướng: Cozy ấm áp, thư giãn hoặc Deep working gọn gàng, ít xao nhãng.</p>
         <ul><li>Tư vấn bố cục theo diện tích có sẵn</li><li>Đèn ánh sáng ấm, kệ, phụ kiện, cây xanh</li><li>Cozy working: ấm, dễ chịu, ngồi lâu</li><li>Deep working: tối giản, tập trung</li></ul>
         <a class="more" href="#ct-decor-working">Xem chi tiết →</a>
@@ -271,8 +271,8 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--photo
       </article>
       <article class="card rgb">
         <div class="cb">
-        <div class="service-photo"><img src="https://images.pexels.com/photos/33888375/pexels-photo-33888375.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Phòng gaming RGB với PC và hai màn hình" loading="lazy" decoding="async"></div>
-        <h3>GAMING ROOM ARGB</h3>
+        <div class="service-photo"><img src="https://www.123led.nl/image/Nanoleaf_4D_PC_Screen_Mirror_Lightstrip_%7C_2.5_meter_%7C_USB_LNA00091_m2_big.jpg" alt="Không gian gaming với hệ thống đèn RGB" loading="lazy"></div>
+        <h3>Gaming room ARGB</h3>
         <p>Setup phòng chơi game với ánh sáng ARGB đồng bộ màu, gọn dây, đẹp khi live stream hoặc quay clip.</p>
         <ul><li>Led ARGB hắt tường, gầm bàn, sau màn hình</li><li>Đồng bộ hiệu ứng màu giữa các thiết bị</li><li>Đi dây gọn, giấu nguồn</li><li>Tư vấn theo ngân sách và diện tích phòng</li></ul>
         <a class="more" href="#ct-gaming">Xem chi tiết →</a>
@@ -287,14 +287,14 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--photo
     <h2>Sản phẩm</h2>
     <p class="lead">Một số sản phẩm và góc setup Quốc An AD nhận làm. Hình dưới là hình minh họa.</p>
     <div class="pgrid">
-      <article class="prod"><div class="product-photo"><img src="https://images.pexels.com/photos/20042067/pexels-photo-20042067.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Băng rôn quảng cáo được in bằng máy in khổ lớn" loading="lazy" decoding="async"></div><div class="pb"><h3><a class="more" href="#ct-in-bat">In bạt</a></h3><p>Băng rôn, pano, backdrop</p></div></article>
-      <article class="prod"><div class="product-photo"><img src="https://images.pexels.com/photos/9101747/pexels-photo-9101747.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Quá trình in ấn và hoàn thiện bảng quảng cáo" loading="lazy" decoding="async"></div><div class="pb"><h3><a class="more" href="#ct-formex">Formex cán bóng / mờ</a></h3><p>Bảng hiệu, bảng giá, tấm trưng bày</p></div></article>
-      <article class="prod"><div class="product-photo"><img src="https://images.pexels.com/photos/2482119/pexels-photo-2482119.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Hộp đèn LED gắn mặt tiền cửa hàng" loading="lazy" decoding="async"></div><div class="pb"><h3><a class="more" href="#ct-hop-den">Hộp đèn LED</a></h3><p>Hộp đèn treo, hộp đèn mặt bạt</p></div></article>
-      <article class="prod"><div class="product-photo"><img src="https://images.pexels.com/photos/4391470/pexels-photo-4391470.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Biển hộp đèn LED quảng cáo ngoài cửa hàng" loading="lazy" decoding="async"></div><div class="pb"><h3><a class="more" href="#ct-bang-hieu">Bảng hiệu cửa hàng</a></h3><p>Bảng hiệu mặt tiền kết hợp hộp đèn</p></div></article>
-      <article class="prod"><div class="product-photo"><img src="https://images.pexels.com/photos/6620974/pexels-photo-6620974.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Thành phẩm in ấn đồ họa" loading="lazy" decoding="async"></div><div class="pb"><h3><a class="more" href="#ct-do-in">In ấn đồ họa</a></h3><p>Standee, tờ rơi, name card</p></div></article>
-      <article class="prod"><div class="product-photo"><img src="https://images.pexels.com/photos/33759184/pexels-photo-33759184.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Góc setup làm việc cozy ánh sáng vàng" loading="lazy" decoding="async"></div><div class="pb"><h3><a class="more" href="#ct-cozy">COZY ROOM</a></h3><p>Tông đen vàng, ánh sáng ấm, kệ sách, cây xanh</p></div></article>
-      <article class="prod"><div class="product-photo"><img src="https://images.pexels.com/photos/667838/pexels-photo-667838.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Bàn làm việc tối giản với màn hình máy tính" loading="lazy" decoding="async"></div><div class="pb"><h3><a class="more" href="#ct-deep">Góc deep working</a></h3><p>Tông đen vàng, gọn, tối giản, tập trung</p></div></article>
-      <article class="prod"><div class="product-photo"><img src="https://images.pexels.com/photos/33888375/pexels-photo-33888375.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1800" alt="Phòng gaming RGB với màn hình và máy tính" loading="lazy" decoding="async"></div><div class="pb"><h3><a class="more" href="#ct-gaming">Phòng gaming ARGB</a></h3><p>Led ARGB đồng bộ màu, đi dây gọn</p></div></article>
+      <article class="prod"><div class="product-photo"><img src="https://st-gorod.com/img/prod-print.webp" alt="Băng rôn quảng cáo được in bằng máy in khổ lớn" loading="lazy"></div><div class="pb"><h3><a class="more" href="#ct-in-bat">In bạt</a></h3><p>Băng rôn, pano, backdrop</p></div></article>
+      <article class="prod"><div class="product-photo"><img src="https://images.squarespace-cdn.com/content/v1/6409277330954d745ca246ed/36175f03-ee21-4232-83ee-e1803b3764e8/unnamed%2B%2815%29.jpg" alt="Quá trình in ấn và hoàn thiện bảng quảng cáo" loading="lazy"></div><div class="pb"><h3><a class="more" href="#ct-formex">Formex cán bóng / mờ</a></h3><p>Bảng hiệu, bảng giá, tấm trưng bày</p></div></article>
+      <article class="prod"><div class="product-photo"><img src="https://neonfl.com/images/shop/storefront_sign.webp" alt="Hộp đèn LED gắn mặt tiền cửa hàng" loading="lazy"></div><div class="pb"><h3><a class="more" href="#ct-hop-den">Hộp đèn LED</a></h3><p>Hộp đèn treo, hộp đèn mặt bạt</p></div></article>
+      <article class="prod"><div class="product-photo"><img src="https://s.alicdn.com/%40sc04/kf/H9945c461ee97432f8fab75aa94826cd56/Wall-Mount-Double-Side-Round-Acrylic-Metal-Led-Light-Box-Advertise-Custom-3d-Print-logo-Led-Light-Barber-Shop-Sign-for-Business.jpg" alt="Biển hộp đèn LED quảng cáo ngoài cửa hàng" loading="lazy"></div><div class="pb"><h3><a class="more" href="#ct-bang-hieu">Bảng hiệu cửa hàng</a></h3><p>Bảng hiệu mặt tiền kết hợp hộp đèn</p></div></article>
+      <article class="prod"><div class="product-photo"><img src="https://assets.pbn.com/2022/09/MS-0902spotlight-09.jpg" alt="Thành phẩm băng rôn quảng cáo khổ lớn" loading="lazy"></div><div class="pb"><h3><a class="more" href="#ct-do-in">Đồ in ấn</a></h3><p>Standee, tờ rơi, name card</p></div></article>
+      <article class="prod"><div class="product-photo"><img src="https://www.desksetupcreator.com/ideas/cozy-desk-setup-ideas/18.webp" alt="Góc setup làm việc cozy ánh sáng vàng" loading="lazy"></div><div class="pb"><h3><a class="more" href="#ct-cozy">Góc cozy working</a></h3><p>Tông đen vàng, ánh sáng ấm, kệ sách, cây xanh</p></div></article>
+      <article class="prod"><div class="product-photo"><img src="https://http2.mlstatic.com/D_886070-MLB111716758870_062026-C.jpg" alt="Bàn làm việc tối giản với màn hình máy tính" loading="lazy"></div><div class="pb"><h3><a class="more" href="#ct-deep">Góc deep working</a></h3><p>Tông đen vàng, gọn, tối giản, tập trung</p></div></article>
+      <article class="prod"><div class="product-photo"><img src="https://www.123led.nl/image/Nanoleaf_4D_PC_Screen_Mirror_Lightstrip_%7C_2.5_meter_%7C_USB_LNA00091_m2_big.jpg" alt="Góc gaming RGB với màn hình và máy tính" loading="lazy"></div><div class="pb"><h3><a class="more" href="#ct-gaming">Phòng gaming ARGB</a></h3><p>Led ARGB đồng bộ màu, đi dây gọn</p></div></article>
     </div>
   </div>
 </section>
@@ -381,25 +381,25 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--photo
 (function(){
 var NOTE="Hình trên là hình minh họa. Gửi kích thước, số lượng hoặc hình không gian để Quốc An AD báo giá.";
 var IMG={
- print:"https://images.pexels.com/photos/20042067/pexels-photo-20042067.jpeg?auto=compress&cs=tinysrgb&w=1800",
- formex:"https://images.pexels.com/photos/9101747/pexels-photo-9101747.jpeg?auto=compress&cs=tinysrgb&w=1800",
- led:"https://images.pexels.com/photos/2482119/pexels-photo-2482119.jpeg?auto=compress&cs=tinysrgb&w=1800",
- sign:"https://images.pexels.com/photos/4391470/pexels-photo-4391470.jpeg?auto=compress&cs=tinysrgb&w=1800",
- stuff:"https://images.pexels.com/photos/6620974/pexels-photo-6620974.jpeg?auto=compress&cs=tinysrgb&w=1800",
- cozy:"https://images.pexels.com/photos/33759184/pexels-photo-33759184.jpeg?auto=compress&cs=tinysrgb&w=1800",
- deep:"https://images.pexels.com/photos/667838/pexels-photo-667838.jpeg?auto=compress&cs=tinysrgb&w=1800",
- game:"https://images.pexels.com/photos/33888375/pexels-photo-33888375.jpeg?auto=compress&cs=tinysrgb&w=1800"
+ print:"https://st-gorod.com/img/prod-print.webp",
+ formex:"https://images.squarespace-cdn.com/content/v1/6409277330954d745ca246ed/36175f03-ee21-4232-83ee-e1803b3764e8/unnamed%2B%2815%29.jpg",
+ led:"https://neonfl.com/images/shop/storefront_sign.webp",
+ sign:"https://s.alicdn.com/%40sc04/kf/H9945c461ee97432f8fab75aa94826cd56/Wall-Mount-Double-Side-Round-Acrylic-Metal-Led-Light-Box-Advertise-Custom-3d-Print-logo-Led-Light-Barber-Shop-Sign-for-Business.jpg",
+ stuff:"https://assets.pbn.com/2022/09/MS-0902spotlight-09.jpg",
+ cozy:"https://www.desksetupcreator.com/ideas/cozy-desk-setup-ideas/18.webp",
+ deep:"https://http2.mlstatic.com/D_886070-MLB111716758870_062026-C.jpg",
+ game:"https://www.123led.nl/image/Nanoleaf_4D_PC_Screen_Mirror_Lightstrip_%7C_2.5_meter_%7C_USB_LNA00091_m2_big.jpg"
 };
 var D={
  "in-bat":{t:"In bạt",c:"Dịch vụ",img:IMG.print,sub:"Băng rôn, pano, backdrop",d:"In bạt khổ lớn cho quảng cáo ngoài trời và trong nhà, màu sắc rõ nét, bền dưới nắng mưa.",l:["Băng rôn, pano, backdrop","Bạt bảng hiệu cửa hàng","Bạt sự kiện, khai trương"]},
  "formex":{t:"In formex cán bóng / mờ",c:"Dịch vụ",img:IMG.formex,sub:"Bảng hiệu, bảng giá, tấm trưng bày",d:"In lên tấm formex rồi cán màng. Cán bóng cho màu tươi, cán mờ để hạn chế chói và phản quang.",l:["Bảng hiệu, bảng giá, bảng chỉ dẫn","Tấm trưng bày, standee","Cắt theo kích thước yêu cầu"]},
  "hop-den":{t:"Hộp đèn LED",c:"Dịch vụ",img:IMG.led,sub:"Hộp đèn treo, hộp đèn mặt bạt",d:"Thiết kế, gia công và lắp đặt hộp đèn LED để bảng hiệu nổi bật cả ban ngày lẫn ban đêm.",l:["Hộp đèn mặt bạt hoặc mặt formex","Khung, đèn LED, nguồn đi kèm","Lắp đặt tận nơi"]},
  "bang-hieu":{t:"Bảng hiệu cửa hàng",c:"Sản phẩm",img:IMG.sign,sub:"Bảng hiệu mặt tiền kết hợp hộp đèn",d:"Bảng hiệu mặt tiền kết hợp hộp đèn LED, giúp cửa hàng dễ nhận ra từ xa.",l:["Bảng hiệu mặt tiền kết hợp hộp đèn","Mặt bạt hoặc mặt formex","Lắp đặt tận nơi"]},
- "do-in":{t:"In ấn đồ họa",c:"Sản phẩm",img:IMG.stuff,sub:"Standee, tờ rơi, name card",d:"Các sản phẩm in ấn phục vụ bán hàng và quảng bá thương hiệu.",l:["Standee","Tờ rơi","Name card"]},
- "decor-working":{t:"DECOR SETUP WORKING",c:"Dịch vụ",img:IMG.cozy,sub:"Cozy hoặc Deep working",d:"Thiết kế góc làm việc theo hai hướng: Cozy ấm áp, thư giãn hoặc Deep working gọn gàng, ít xao nhãng.",l:["Tư vấn bố cục theo diện tích có sẵn","Đèn ánh sáng ấm, kệ, phụ kiện, cây xanh","Cozy working: ấm, dễ chịu, ngồi lâu","Deep working: tối giản, tập trung"]},
- "cozy":{t:"COZY ROOM",c:"Sản phẩm",img:IMG.cozy,sub:"Tông đen vàng, ánh sáng ấm, kệ sách, cây xanh",d:"Góc làm việc ấm áp, dễ chịu, phù hợp ngồi lâu với ánh sáng vàng, kệ sách và cây xanh.",l:["Đèn ánh sáng ấm","Kệ sách, phụ kiện, cây xanh","Tư vấn bố cục theo diện tích có sẵn"]},
+ "do-in":{t:"Đồ in ấn",c:"Sản phẩm",img:IMG.stuff,sub:"Standee, tờ rơi, name card",d:"Các sản phẩm in ấn phục vụ bán hàng và quảng bá thương hiệu.",l:["Standee","Tờ rơi","Name card"]},
+ "decor-working":{t:"Decor setup working",c:"Dịch vụ",img:IMG.cozy,sub:"Cozy hoặc Deep working",d:"Thiết kế góc làm việc theo hai hướng: Cozy ấm áp, thư giãn hoặc Deep working gọn gàng, ít xao nhãng.",l:["Tư vấn bố cục theo diện tích có sẵn","Đèn ánh sáng ấm, kệ, phụ kiện, cây xanh","Cozy working: ấm, dễ chịu, ngồi lâu","Deep working: tối giản, tập trung"]},
+ "cozy":{t:"Góc cozy working",c:"Sản phẩm",img:IMG.cozy,sub:"Tông đen vàng, ánh sáng ấm, kệ sách, cây xanh",d:"Góc làm việc ấm áp, dễ chịu, phù hợp ngồi lâu với ánh sáng vàng, kệ sách và cây xanh.",l:["Đèn ánh sáng ấm","Kệ sách, phụ kiện, cây xanh","Tư vấn bố cục theo diện tích có sẵn"]},
  "deep":{t:"Góc deep working",c:"Sản phẩm",img:IMG.deep,sub:"Tông đen vàng, gọn, tối giản, tập trung",d:"Góc làm việc gọn gàng, tối giản, hạn chế xao nhãng để tập trung làm việc.",l:["Bố cục tối giản","Tông đen vàng","Tư vấn bố cục theo diện tích có sẵn"]},
- "gaming":{t:"GAMING ROOM ARGB",c:"Dịch vụ",img:IMG.game,sub:"Led ARGB đồng bộ màu, đi dây gọn",d:"Setup phòng chơi game với ánh sáng ARGB đồng bộ màu, gọn dây, đẹp khi live stream hoặc quay clip.",l:["Led ARGB hắt tường, gầm bàn, sau màn hình","Đồng bộ hiệu ứng màu giữa các thiết bị","Đi dây gọn, giấu nguồn","Tư vấn theo ngân sách và diện tích phòng"]}
+ "gaming":{t:"Gaming room ARGB",c:"Dịch vụ",img:IMG.game,sub:"Led ARGB đồng bộ màu, đi dây gọn",d:"Setup phòng chơi game với ánh sáng ARGB đồng bộ màu, gọn dây, đẹp khi live stream hoặc quay clip.",l:["Led ARGB hắt tường, gầm bàn, sau màn hình","Đồng bộ hiệu ứng màu giữa các thiết bị","Đi dây gọn, giấu nguồn","Tư vấn theo ngân sách và diện tích phòng"]}
 };
 var TITLES={home:"Quốc An AD | In bạt, formex, hộp đèn LED, decor setup tại Đà Lạt","dich-vu":"Dịch vụ","san-pham":"Sản phẩm","quy-trinh":"Quy trình làm việc","gioi-thieu":"Giới thiệu","lien-he":"Liên hệ báo giá"};
 var $=function(i){return document.getElementById(i)};
