@@ -671,6 +671,17 @@ html.lock,html.lock body{overflow:hidden}
 
 <script>
 (function(){
+fetch("data/site.json").then(function(response){
+ if(!response.ok)throw new Error("HTTP "+response.status+" while loading data/site.json");
+ return response.json();
+}).then(function(siteData){
+ if(!siteData||!Array.isArray(siteData.items)||!Array.isArray(siteData.gallery))throw new Error("data/site.json must contain items and gallery lists");
+ siteData.items.forEach(function(item){
+  if(!item||typeof item.id!=="string"||typeof item.title!=="string"||typeof item.category!=="string"||typeof item.image!=="string"||typeof item.summary!=="string"||typeof item.description!=="string"||!Array.isArray(item.details))throw new Error("Invalid editable item in data/site.json");
+ });
+ siteData.gallery.forEach(function(item){
+  if(!item||typeof item.image!=="string"||typeof item.alt!=="string"||typeof item.caption!=="string")throw new Error("Invalid gallery item in data/site.json");
+ });
 var NOTE="Hình trên là hình minh họa. Gửi kích thước, số lượng hoặc hình không gian để Quốc An AD báo giá.";
 var IMG={
  print:"https://www.rafazmultibusiness.com/images/departments/large-format.jpg",
@@ -731,6 +742,11 @@ E("phu-kien","decor","Phụ kiện bàn làm việc","Hợp góc Deep working","
 var G={hiflex:["in-bat","hop-den","bang-hieu","bang-ron","pano","backdrop"],formex:["formex","menu","poster","bang-gia","do-in"],decor:["cozy","deep","gaming","den-ban","led-hat-tuong","led-gam-ban","ke-treo","cay-xanh","phu-kien"]};
 Object.keys(G).forEach(function(g){G[g].forEach(function(k){D[k].g=g})});
 TITLES["sp-hiflex"]="In bạt hiflex";TITLES["sp-formex"]="Formex";TITLES["sp-decor"]="Đèn và decor";
+siteData.items.forEach(function(item){
+ var existing=D[item.id];
+ if(!existing)throw new Error("Unknown editable item ID: "+item.id);
+ D[item.id]={t:item.title,c:item.category,img:item.image,sub:item.summary,d:item.description,l:item.details,g:existing.g};
+});
 var $=function(i){return document.getElementById(i)};
 var pages=[].slice.call(document.querySelectorAll(".page"));
 var navs=[].slice.call(document.querySelectorAll("nav a"));
@@ -743,11 +759,11 @@ function detail(slug){
   $("ctTitle").textContent=x.t;$("ctDesc").textContent=x.d;
   $("ctCrumb").textContent="Trang chủ / "+x.c+" / "+x.t;
   $("ctNote").textContent=NOTE;$("ctAdd").dataset.s=slug;
-  $("ctList").innerHTML=x.l.map(function(i){return '<label class="opt"><input type="checkbox" value="'+i+'"><span class="dot"></span><span>'+i+'</span></label>'}).join("");$("ctSize").value="";$("ctQty").value=1;
+  $("ctList").innerHTML=x.l.map(function(i){return '<label class="opt"><input type="checkbox" value="'+esc(i)+'"><span class="dot"></span><span>'+esc(i)+'</span></label>'}).join("");$("ctSize").value="";$("ctQty").value=1;
   var back=$("ctBack");back.setAttribute("href","#"+last);
   back.textContent="← Quay lại "+(TITLES[last]||"Dịch vụ");
   $("ctRel").innerHTML=Object.keys(D).filter(function(k){return k!==slug&&(!x.g||D[k].g===x.g)}).slice(0,4).map(function(k){
-    var y=D[k];return '<article class="prod"><div class="product-photo"><img src="'+y.img+'" alt="'+y.t+'" loading="lazy"></div><div class="pb"><h3><a class="more" href="#ct-'+k+'">'+y.t+'</a></h3><p>'+y.sub+'</p></div></article>';
+    var y=D[k];return '<article class="prod"><div class="product-photo"><img src="'+esc(y.img)+'" alt="'+esc(y.t)+'" loading="lazy"></div><div class="pb"><h3><a class="more" href="#ct-'+k+'">'+esc(y.t)+'</a></h3><p>'+esc(y.sub)+'</p></div></article>';
   }).join("");
   document.title=x.t+" | Quốc An AD";
   return true;
@@ -801,7 +817,7 @@ function toast(m){var t=$("toast");t.textContent=m;t.classList.remove("on");void
 function render(){
   var l=$("cartList");$("cartSend").disabled=$("cartClear").disabled=!cart.length;
   if(!cart.length){l.innerHTML='<p class="empty">Giỏ hàng đang trống.<br>Chọn sản phẩm hoặc dịch vụ để thêm vào.</p>';return}
-  l.innerHTML=cart.map(function(x,i){var d=D[x.s],t=(x.o.length?esc(x.o.join(" · ")):"")+(x.z?(x.o.length?"<br>":"")+"Kích thước: "+esc(x.z):"");return '<div class="ci'+(i===fresh?' new':'')+'" data-i="'+i+'"><img src="'+d.img+'" alt=""><div><b>'+d.t+'</b>'+(t?'<small>'+t+'</small>':'')+'<div class="qty"><button type="button" data-q="-1" aria-label="Giảm">−</button><span>'+x.q+'</span><button type="button" data-q="1" aria-label="Tăng">+</button></div></div><button type="button" class="rm" data-rm aria-label="Xóa '+d.t+'">×</button><input class="nt" placeholder="Ghi chú thêm..." value="'+esc(x.n)+'"></div>'}).join("");
+  l.innerHTML=cart.map(function(x,i){var d=D[x.s],t=(x.o.length?esc(x.o.join(" · ")):"")+(x.z?(x.o.length?"<br>":"")+"Kích thước: "+esc(x.z):"");return '<div class="ci'+(i===fresh?' new':'')+'" data-i="'+i+'"><img src="'+esc(d.img)+'" alt=""><div><b>'+esc(d.t)+'</b>'+(t?'<small>'+t+'</small>':'')+'<div class="qty"><button type="button" data-q="-1" aria-label="Giảm">−</button><span>'+x.q+'</span><button type="button" data-q="1" aria-label="Tăng">+</button></div></div><button type="button" class="rm" data-rm aria-label="Xóa '+esc(d.t)+'">×</button><input class="nt" placeholder="Ghi chú thêm..." value="'+esc(x.n)+'"></div>'}).join("");
   fresh=-1;
 }
 function addFull(s){
@@ -837,11 +853,26 @@ document.addEventListener("keydown",function(e){if(e.key==="Escape")closeC()});
 var sx=0,sy=0;
 dr.addEventListener("touchstart",function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
 dr.addEventListener("touchend",function(e){var t=e.changedTouches[0];if(t.clientX-sx>80&&Math.abs(t.clientY-sy)<60)closeC()},{passive:true});
-Object.keys(G).forEach(function(g){$("g-"+g).innerHTML=G[g].map(function(k){var y=D[k];return '<article class="prod"><div class="product-photo"><img src="'+y.img+'" alt="'+y.t+'" loading="lazy"></div><div class="pb"><h3><a class="more" href="#ct-'+k+'">'+y.t+'</a></h3><p>'+y.sub+'</p></div></article>'}).join("")});
+Object.keys(G).forEach(function(g){$("g-"+g).innerHTML=G[g].map(function(k){var y=D[k];return '<article class="prod"><div class="product-photo"><img src="'+esc(y.img)+'" alt="'+esc(y.t)+'" loading="lazy"></div><div class="pb"><h3><a class="more" href="#ct-'+k+'">'+esc(y.t)+'</a></h3><p>'+esc(y.sub)+'</p></div></article>'}).join("")});
+[].slice.call(document.querySelectorAll('a.more[href^="#ct-"]')).forEach(function(a){
+ var key=a.getAttribute("href").slice(4),item=D[key],card=a.closest(".card");
+ if(!item||!card)return;
+ var image=card.querySelector(".service-photo img"),title=card.querySelector("h3");
+ if(image){image.src=item.img;image.alt=item.t}
+ if(title)title.textContent=item.t;
+});
 /* THAY ẢNH XƯỞNG: thay đường dẫn (phần tử đầu mỗi dòng) bằng ảnh thật, ví dụ "images/xuong-1.jpg" */
-$("gallery").innerHTML=[[IMG.print,"Máy in khổ lớn đang in băng rôn","In bạt khổ lớn"],[IMG.formex,"Thợ kiểm tra thành phẩm in","Kiểm tra thành phẩm"],[IMG.led,"Hộp đèn LED gắn mặt tiền cửa hàng","Hộp đèn LED"],[IMG.stuff,"Băng rôn quảng cáo thành phẩm","Băng rôn thành phẩm"],[IMG.print,"Khu vực gia công và chuẩn bị sản phẩm","Khu gia công"],[IMG.sign,"Lắp đặt bảng hiệu tại cửa hàng","Lắp đặt tận nơi"]].map(function(g){return '<figure><img src="'+g[0]+'" alt="'+g[1]+'" loading="lazy"><figcaption>'+g[2]+'</figcaption></figure>'}).join("");
+$("gallery").innerHTML=siteData.gallery.map(function(g){return '<figure><img src="'+esc(g.image)+'" alt="'+esc(g.alt)+'" loading="lazy"><figcaption>'+esc(g.caption)+'</figcaption></figure>'}).join("");
 badge();
 prev=location.hash;route();
+}).catch(function(error){
+ console.error("Could not load the editable website content:",error);
+ var notice=document.createElement("p");
+ notice.setAttribute("role","alert");
+ notice.textContent="Không tải được dữ liệu nội dung website. Vui lòng kiểm tra file data/site.json.";
+ notice.style.cssText="position:fixed;z-index:9999;left:16px;right:16px;bottom:16px;padding:14px;background:#8b1e2d;color:white;border-radius:4px";
+ document.body.appendChild(notice);
+});
 })();
 
 /* Keep the in-switch ON/OFF text synced with the existing light toggle. */

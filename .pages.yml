@@ -1,0 +1,54 @@
+media:
+  input: images
+  output: /an.github.io./images
+
+content:
+  - name: website
+    label: Nội dung website
+    type: file
+    path: data/site.json
+    format: json
+    operations: false
+    fields:
+      - name: items
+        label: Dịch vụ và sản phẩm
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: Mã mục (không chỉnh)
+            type: string
+            readonly: true
+          - name: title
+            label: Tên hiển thị
+            type: string
+          - name: category
+            label: Loại mục
+            type: string
+          - name: image
+            label: Ảnh minh họa
+            type: image
+          - name: summary
+            label: Mô tả ngắn
+            type: text
+          - name: description
+            label: Mô tả chi tiết
+            type: text
+          - name: details
+            label: Các hạng mục
+            type: string
+            list: true
+      - name: gallery
+        label: Ảnh xưởng
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Ảnh
+            type: image
+          - name: alt
+            label: Mô tả ảnh
+            type: string
+          - name: caption
+            label: Chú thích
+            type: string

@@ -1,0 +1,311 @@
+{
+  "items": [
+    {
+      "id": "in-bat",
+      "title": "In bạt",
+      "category": "Dịch vụ",
+      "image": "https://www.rafazmultibusiness.com/images/departments/large-format.jpg",
+      "summary": "Băng rôn, pano, backdrop",
+      "description": "In bạt khổ lớn cho quảng cáo ngoài trời và trong nhà, màu sắc rõ nét, bền dưới nắng mưa.",
+      "details": [
+        "Băng rôn, pano, backdrop",
+        "Bạt bảng hiệu cửa hàng",
+        "Bạt sự kiện, khai trương"
+      ]
+    },
+    {
+      "id": "formex",
+      "title": "In formex cán bóng / mờ",
+      "category": "Dịch vụ",
+      "image": "https://tiendulight.com/media/files/3%288%29.png",
+      "summary": "Bảng hiệu, bảng giá, tấm trưng bày",
+      "description": "In lên tấm formex rồi cán màng. Cán bóng cho màu tươi, cán mờ để hạn chế chói và phản quang.",
+      "details": [
+        "Bảng hiệu, bảng giá, bảng chỉ dẫn",
+        "Tấm trưng bày, standee",
+        "Cắt theo kích thước yêu cầu"
+      ]
+    },
+    {
+      "id": "hop-den",
+      "title": "Hộp đèn LED",
+      "category": "Dịch vụ",
+      "image": "https://www.neonfl.com/images/shop/storefront_sign.webp",
+      "summary": "Hộp đèn treo, hộp đèn mặt bạt",
+      "description": "Thiết kế, gia công và lắp đặt hộp đèn LED để bảng hiệu nổi bật cả ban ngày lẫn ban đêm.",
+      "details": [
+        "Hộp đèn mặt bạt hoặc mặt formex",
+        "Khung, đèn LED, nguồn đi kèm",
+        "Lắp đặt tận nơi"
+      ]
+    },
+    {
+      "id": "bang-hieu",
+      "title": "Bảng hiệu cửa hàng",
+      "category": "Sản phẩm",
+      "image": "https://www.octopus.co.th/cdn/shop/products/image_9860f0bc-a5f0-411c-b15f-74dfd2f7c529-130497.jpg?v=1748860828&width=1946",
+      "summary": "Bảng hiệu mặt tiền kết hợp hộp đèn",
+      "description": "Bảng hiệu mặt tiền kết hợp hộp đèn LED, giúp cửa hàng dễ nhận ra từ xa.",
+      "details": [
+        "Bảng hiệu mặt tiền kết hợp hộp đèn",
+        "Mặt bạt hoặc mặt formex",
+        "Lắp đặt tận nơi"
+      ]
+    },
+    {
+      "id": "do-in",
+      "title": "Đồ in ấn",
+      "category": "Sản phẩm",
+      "image": "https://printgo.vn/uploads/products/776829/standee-cuon-nhom-cao-cap-80x200-2_1592267846.jpg",
+      "summary": "Standee, tờ rơi, name card",
+      "description": "Các sản phẩm in ấn phục vụ bán hàng và quảng bá thương hiệu.",
+      "details": [
+        "Standee",
+        "Tờ rơi",
+        "Name card"
+      ]
+    },
+    {
+      "id": "decor-working",
+      "title": "Decor setup working",
+      "category": "Dịch vụ",
+      "image": "https://images.pexels.com/photos/13162092/pexels-photo-13162092.jpeg?cs=srgb&dl=pexels-nguyendesigner-13162092.jpg&fm=jpg",
+      "summary": "Cozy hoặc Deep working",
+      "description": "Thiết kế góc làm việc theo hai hướng: Cozy ấm áp, thư giãn hoặc Deep working gọn gàng, ít xao nhãng.",
+      "details": [
+        "Tư vấn bố cục theo diện tích có sẵn",
+        "Đèn ánh sáng ấm, kệ, phụ kiện, cây xanh",
+        "Cozy working: ấm, dễ chịu, ngồi lâu",
+        "Deep working: tối giản, tập trung"
+      ]
+    },
+    {
+      "id": "cozy",
+      "title": "Góc cozy working",
+      "category": "Sản phẩm",
+      "image": "https://images.pexels.com/photos/13162092/pexels-photo-13162092.jpeg?cs=srgb&dl=pexels-nguyendesigner-13162092.jpg&fm=jpg",
+      "summary": "Tông đen vàng, ánh sáng ấm, kệ sách, cây xanh",
+      "description": "Góc làm việc ấm áp, dễ chịu, phù hợp ngồi lâu với ánh sáng vàng, kệ sách và cây xanh.",
+      "details": [
+        "Đèn ánh sáng ấm",
+        "Kệ sách, phụ kiện, cây xanh",
+        "Tư vấn bố cục theo diện tích có sẵn"
+      ]
+    },
+    {
+      "id": "deep",
+      "title": "Góc deep working",
+      "category": "Sản phẩm",
+      "image": "https://images.pexels.com/photos/6476588/pexels-photo-6476588.jpeg?cs=srgb&dl=pexels-mikael-blomkvist-6476588.jpg&fm=jpg",
+      "summary": "Tông đen vàng, gọn, tối giản, tập trung",
+      "description": "Góc làm việc gọn gàng, tối giản, hạn chế xao nhãng để tập trung làm việc.",
+      "details": [
+        "Bố cục tối giản",
+        "Tông đen vàng",
+        "Tư vấn bố cục theo diện tích có sẵn"
+      ]
+    },
+    {
+      "id": "gaming",
+      "title": "Gaming room ARGB",
+      "category": "Dịch vụ",
+      "image": "https://images.pexels.com/photos/17784701/pexels-photo-17784701.jpeg?cs=srgb&dl=pexels-pramodtiwari-17784701.jpg&fm=jpg",
+      "summary": "Led ARGB đồng bộ màu, đi dây gọn",
+      "description": "Setup phòng chơi game với ánh sáng ARGB đồng bộ màu, gọn dây, đẹp khi live stream hoặc quay clip.",
+      "details": [
+        "Led ARGB hắt tường, gầm bàn, sau màn hình",
+        "Đồng bộ hiệu ứng màu giữa các thiết bị",
+        "Đi dây gọn, giấu nguồn",
+        "Tư vấn theo ngân sách và diện tích phòng"
+      ]
+    },
+    {
+      "id": "bang-ron",
+      "title": "Băng rôn hiflex",
+      "category": "Sản phẩm",
+      "image": "https://www.rafazmultibusiness.com/images/departments/large-format.jpg",
+      "summary": "Treo sự kiện, khai trương",
+      "description": "In băng rôn hiflex khổ lớn, màu rõ, bo viền và đục khoen sẵn.",
+      "details": [
+        "Kích thước theo yêu cầu",
+        "Bo viền, đục khoen",
+        "In nhanh cho sự kiện"
+      ]
+    },
+    {
+      "id": "pano",
+      "title": "Pano quảng cáo",
+      "category": "Sản phẩm",
+      "image": "https://www.jpbcommunication-avis.com/medias-adh/p/q/p/pqp-atelier-jpb/2026/05/18/224984/installation-de-panneaux-et-supports-grand-format.webp",
+      "summary": "Pano ngoài trời, khung sắt",
+      "description": "In pano hiflex dán khung, bền dưới nắng mưa.",
+      "details": [
+        "Pano khung sắt",
+        "Hiflex chống nắng",
+        "Lắp đặt tận nơi"
+      ]
+    },
+    {
+      "id": "backdrop",
+      "title": "Backdrop sự kiện",
+      "category": "Sản phẩm",
+      "image": "https://printgo.vn/uploads/products/776829/standee-cuon-nhom-cao-cap-80x200-2_1592267846.jpg",
+      "summary": "Phông nền khai trương, chụp hình",
+      "description": "Backdrop hiflex cho khai trương, tiệc, sân khấu nhỏ.",
+      "details": [
+        "Thiết kế theo chủ đề",
+        "Khung hoặc treo tường",
+        "Giao và lắp đặt"
+      ]
+    },
+    {
+      "id": "menu",
+      "title": "Menu formex",
+      "category": "Sản phẩm",
+      "image": "https://www.adroniki.com/cdn/shop/files/Tabletop_Magnetic_Menu_Board_-_Set_of_6_13.png?v=1761161652",
+      "summary": "Menu quán cà phê, nhà hàng",
+      "description": "In menu lên formex cán màng, cầm chắc tay, dễ lau chùi.",
+      "details": [
+        "Cán bóng hoặc mờ",
+        "Cắt bo góc theo mẫu",
+        "Menu đứng hoặc treo tường"
+      ]
+    },
+    {
+      "id": "poster",
+      "title": "Poster formex",
+      "category": "Sản phẩm",
+      "image": "https://img.yfisher.com/m5943/1770100660998-kt-board-1/jpg70-t3-scale100.webp",
+      "summary": "Poster quảng cáo, khuyến mãi",
+      "description": "Poster in trên tấm formex phẳng, màu tươi, treo hoặc dựng đều đẹp.",
+      "details": [
+        "Khổ A3, A2, A1 hoặc theo yêu cầu",
+        "Cán bóng hoặc mờ",
+        "Có chân đế nếu cần"
+      ]
+    },
+    {
+      "id": "bang-gia",
+      "title": "Bảng giá formex",
+      "category": "Sản phẩm",
+      "image": "https://mayincongnghieppttv.com.vn/Files/46/Tin%20t%E1%BB%A9c%202/%E1%BA%A2nh%20tin%20t%E1%BB%A9c%20v%E1%BA%ADt%20t%C6%B0/ung-dung-tam-formex-2mm-3mm-5mm-8mm-10mm-15mm.jpg",
+      "summary": "Bảng giá, bảng chỉ dẫn",
+      "description": "Bảng giá, bảng chỉ dẫn rõ chữ, bền, dễ thay nội dung.",
+      "details": [
+        "Cắt theo kích thước yêu cầu",
+        "Cán mờ chống chói",
+        "Dán tường hoặc dựng đứng"
+      ]
+    },
+    {
+      "id": "den-ban",
+      "title": "Đèn bàn ánh sáng ấm",
+      "category": "Sản phẩm",
+      "image": "https://kanademono.design/cdn/shop/files/DSL-120_BK_240215_15_1080x.jpg?v=1708501106",
+      "summary": "Hợp góc Cozy, Deep working",
+      "description": "Đèn bàn tông vàng ấm, dịu mắt khi ngồi lâu.",
+      "details": [
+        "Ánh sáng vàng ấm",
+        "Chỉnh được độ sáng",
+        "Tư vấn theo kích thước bàn"
+      ]
+    },
+    {
+      "id": "led-hat-tuong",
+      "title": "LED hắt tường",
+      "category": "Sản phẩm",
+      "image": "https://image.made-in-china.com/202f0j00NCDvlmFMPucB/New-Century-Modern-Style-Tapered-Legs-Wooden-Study-Writing-Desk.webp",
+      "summary": "Hợp góc Cozy, Gaming",
+      "description": "Dải LED hắt tường tạo ánh sáng gián tiếp, thêm chiều sâu cho góc phòng.",
+      "details": [
+        "Tông vàng ấm hoặc ARGB",
+        "Đi dây gọn, giấu nguồn",
+        "Lắp theo diện tích tường"
+      ]
+    },
+    {
+      "id": "led-gam-ban",
+      "title": "LED gầm bàn",
+      "category": "Sản phẩm",
+      "image": "https://images.pexels.com/photos/17784701/pexels-photo-17784701.jpeg?cs=srgb&dl=pexels-pramodtiwari-17784701.jpg&fm=jpg",
+      "summary": "Hợp góc Gaming",
+      "description": "LED gầm bàn tạo viền sáng quanh bàn, nổi bật khi quay clip hoặc live stream.",
+      "details": [
+        "ARGB đồng bộ màu",
+        "Điều khiển bằng remote hoặc app",
+        "Đi dây dưới bàn"
+      ]
+    },
+    {
+      "id": "ke-treo",
+      "title": "Kệ treo tường",
+      "category": "Sản phẩm",
+      "image": "https://lightandlayer.com/img/image2_office-desk-ideas_incorporate-functional-shelving.jpg",
+      "summary": "Hợp góc Cozy, Deep working",
+      "description": "Kệ treo tường để sách và đồ trang trí, giữ mặt bàn gọn.",
+      "details": [
+        "Tông đen hoặc gỗ",
+        "Chịu lực theo yêu cầu",
+        "Tư vấn vị trí treo"
+      ]
+    },
+    {
+      "id": "cay-xanh",
+      "title": "Cây xanh mini",
+      "category": "Sản phẩm",
+      "image": "https://images.pexels.com/photos/6045734/pexels-photo-6045734.jpeg?cs=srgb&dl=pexels-skylar-kang-6045734.jpg&fm=jpg",
+      "summary": "Hợp góc Cozy",
+      "description": "Chậu cây nhỏ đặt bàn hoặc kệ, giúp góc làm việc dịu và tươi hơn.",
+      "details": [
+        "Cây dễ chăm",
+        "Chậu hợp phong cách góc",
+        "Có cây giả nếu cần"
+      ]
+    },
+    {
+      "id": "phu-kien",
+      "title": "Phụ kiện bàn làm việc",
+      "category": "Sản phẩm",
+      "image": "https://i.etsystatic.com/53966059/r/il/a6ff6a/6290118310/il_794xN.6290118310_7oki.jpg",
+      "summary": "Hợp góc Deep working",
+      "description": "Tấm lót bàn, khay đựng, giá đỡ màn hình giúp bàn gọn, ít xao nhãng.",
+      "details": [
+        "Tông đen vàng tối giản",
+        "Khay, giá đỡ, lót chuột",
+        "Chọn theo bố cục bàn"
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "image": "https://www.rafazmultibusiness.com/images/departments/large-format.jpg",
+      "alt": "Máy in khổ lớn đang in băng rôn",
+      "caption": "In bạt khổ lớn"
+    },
+    {
+      "image": "https://tiendulight.com/media/files/3%288%29.png",
+      "alt": "Thợ kiểm tra thành phẩm in",
+      "caption": "Kiểm tra thành phẩm"
+    },
+    {
+      "image": "https://www.neonfl.com/images/shop/storefront_sign.webp",
+      "alt": "Hộp đèn LED gắn mặt tiền cửa hàng",
+      "caption": "Hộp đèn LED"
+    },
+    {
+      "image": "https://printgo.vn/uploads/products/776829/standee-cuon-nhom-cao-cap-80x200-2_1592267846.jpg",
+      "alt": "Băng rôn quảng cáo thành phẩm",
+      "caption": "Băng rôn thành phẩm"
+    },
+    {
+      "image": "https://www.rafazmultibusiness.com/images/departments/large-format.jpg",
+      "alt": "Khu vực gia công và chuẩn bị sản phẩm",
+      "caption": "Khu gia công"
+    },
+    {
+      "image": "https://www.octopus.co.th/cdn/shop/products/image_9860f0bc-a5f0-411c-b15f-74dfd2f7c529-130497.jpg?v=1748860828&width=1946",
+      "alt": "Lắp đặt bảng hiệu tại cửa hàng",
+      "caption": "Lắp đặt tận nơi"
+    }
+  ]
+}
