@@ -82,13 +82,11 @@ section h2{font-size:clamp(26px,4vw,40px);margin-bottom:14px}
 .cc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .cc a{display:block;border:2px solid #3a3f47;border-radius:4px;padding:22px;text-decoration:none}
 .cc a:hover{border-color:var(--led)}
-.cc a[href^="tel:"]{max-width:260px;padding:14px 18px;border-radius:10px;transition:background .4s,color .4s,border-color .4s,box-shadow .4s}
-#lamp:checked ~ main .cc a[href^="tel:"]{background:#ffe6a6;border-color:#ffe6a6;color:#1c1a14;box-shadow:0 0 12px 2px rgba(255,236,170,.75),0 0 30px 8px rgba(255,214,120,.35)}
-#lamp:checked ~ main .cc a[href^="tel:"] span{color:#65572e}
-#lamp:not(:checked) ~ main .cc a[href^="tel:"]{background:#f1f2f4;border-color:#f1f2f4;color:#8b919a;box-shadow:none}
-#lamp:not(:checked) ~ main .cc a[href^="tel:"] span{color:#8b919a}
 .cc span{display:block;color:#9aa0a6;font-size:14px}
 .cc b{font:700 20px/1.25 "Montserrat","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:.3px;display:block;margin-top:4px}
+.phone-btn{transition:background .4s,color .4s,border-color .4s,box-shadow .4s}
+#lamp:checked ~ header .phone-btn{background:#ffe6a6;border-color:#ffe6a6;color:#1c1a14;box-shadow:0 0 8px 1px rgba(255,236,170,.85),0 0 26px 6px rgba(255,214,120,.5)}
+#lamp:not(:checked) ~ header .phone-btn{background:#f1f2f4;border-color:#f1f2f4;color:#8b919a;box-shadow:none}
 footer{padding:28px 0 96px;font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between}
 .float{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:10px;z-index:30}
@@ -475,7 +473,7 @@ html.lock,html.lock body{overflow:hidden}
     <nav aria-label="Menu chính">
       <a href="#dich-vu">Dịch vụ</a><a href="#san-pham">Sản phẩm</a><a href="#quy-trinh">Quy trình</a><a href="#gioi-thieu">Giới thiệu</a><a href="#lien-he">Liên hệ</a>
     </nav>
-    <div class="barr"><button type="button" class="cartbtn" id="cartBtn" aria-label="Giỏ hàng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 7H6"/></svg><span class="badge" id="cartCount">0</span></button><a class="btn" href="tel:0899986722">Gọi 0899 986 722</a></div>
+    <div class="barr"><button type="button" class="cartbtn" id="cartBtn" aria-label="Giỏ hàng"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 7H6"/></svg><span class="badge" id="cartCount">0</span></button><a class="btn phone-btn" href="tel:0899986722">0899 986 722</a></div>
   </div>
   <div class="strip" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 </header>
