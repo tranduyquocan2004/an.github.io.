@@ -42,7 +42,7 @@ nav a:hover{color:var(--red)}nav a[aria-current="page"]{border-bottom-color:var(
 .hero .btn{background:var(--led);border-color:var(--led);color:#15181c}
 .hero .btn.alt{background:transparent;color:#f1f1ee;border-color:#6b7178}
 .actions{display:flex;flex-wrap:wrap;gap:12px}
-.sign{display:block;cursor:pointer;touch-action:manipulation;border:8px solid #2e3239;border-radius:6px;background:#2b2e34;transition:box-shadow .4s,border-color .4s}
+.sign{display:block;cursor:pointer;touch-action:manipulation;border:0;border-radius:6px;background:#2b2e34;transition:box-shadow .4s,background .4s}
 .face{padding:50px 24px;text-align:center;background:#2b2e34;color:#4d5159;transition:background .4s,color .4s;min-height:250px;display:flex;flex-direction:column;justify-content:center;gap:12px}
 .face b{font:700 clamp(46px,8vw,84px)/1 "Montserrat","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:2px}
 .face small{font-size:16px;font-weight:500;letter-spacing:.5px}
@@ -82,6 +82,11 @@ section h2{font-size:clamp(26px,4vw,40px);margin-bottom:14px}
 .cc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .cc a{display:block;border:2px solid #3a3f47;border-radius:4px;padding:22px;text-decoration:none}
 .cc a:hover{border-color:var(--led)}
+.cc a[href^="tel:"]{max-width:260px;padding:14px 18px;border-radius:10px;transition:background .4s,color .4s,border-color .4s,box-shadow .4s}
+#lamp:checked ~ main .cc a[href^="tel:"]{background:#ffe6a6;border-color:#ffe6a6;color:#1c1a14;box-shadow:0 0 12px 2px rgba(255,236,170,.75),0 0 30px 8px rgba(255,214,120,.35)}
+#lamp:checked ~ main .cc a[href^="tel:"] span{color:#65572e}
+#lamp:not(:checked) ~ main .cc a[href^="tel:"]{background:#f1f2f4;border-color:#f1f2f4;color:#8b919a;box-shadow:none}
+#lamp:not(:checked) ~ main .cc a[href^="tel:"] span{color:#8b919a}
 .cc span{display:block;color:#9aa0a6;font-size:14px}
 .cc b{font:700 20px/1.25 "Montserrat","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;letter-spacing:.3px;display:block;margin-top:4px}
 footer{padding:28px 0 96px;font-size:14px;color:var(--mute)}
