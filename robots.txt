@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tranduyquocan2004.github.io/an.github.io./sitemap.xml
